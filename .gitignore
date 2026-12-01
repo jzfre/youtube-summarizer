@@ -9,3 +9,5 @@ venv/
 __pycache__/
 .pytest_cache/
 *.py[cod]
+# Host-only alias to the deployed Compose file
+/compose.yaml
